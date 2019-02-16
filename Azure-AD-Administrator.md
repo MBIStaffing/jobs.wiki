@@ -19,12 +19,11 @@ MCSE: Server Infrastructure (preferred); MCSA: Windows Server 2012 (preferred).
 **Experience**
 
 _Analytical knowledge of:_
-* Windows Server 2008/2012 Active Directory
+* Windows Server Active Directory / Office 365 Microsoft Azure Active Directory
 * Domain Services
 * Domain Controllers
 * DNS/DHCP
 * TCP/IP
-* Microsoft Server 2008, 2012
 * Fundamental understanding of networking and network security practices
 * Ability to create and maintain GPOs, OUs, DFS, LDAP, Security Policies and directory replication.
 * Five years Information Technology with experience in Active Directory Management including writing shell scripts to solve complex problems, GPO editing and deployment, promoting and demoting AD servers and working with AD schemes.
